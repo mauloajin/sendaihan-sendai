@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "伊達魚貝料理 仙台藩｜個室割烹料理",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "18:00-22:30",
+      "水曜日の営業時間": "18:00-22:30",
+      "木曜日の営業時間": "18:00-22:30",
+      "金曜日の営業時間": "18:00-22:30",
+      "土曜日の営業時間": "18:00-22:30"
+    },
+    "source": "https://www.google.com/maps?cid=7894474788441935717",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "伊達魚貝料理 仙台藩"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7894474788441935717",
+    "https://sendaihan.jp/",
+    "https://tabelog.com/miyagi/A0401/A040101/4000317/",
+    "https://restaurant.ikyu.com/148901",
+    "https://r.gnavi.co.jp/plan/t357700/plan-reserve/plan/plan_list/?sc_cid=google_kg_reserve",
+    "https://sendaihan.jp/cuisine/",
+    "https://sendaihan.jp/shop/",
+    "https://www.instagram.com/sendaihan/"
+  ],
+  "photoSource": {
+    "folder": "17jrLkebprZjwxLB5SHlFWO0QvrBIIwXy",
+    "hero": {
+      "driveId": "14fsruOaXp8GWFc3HuG3LhK8jD39QgtEl",
+      "title": "IMG_9391.PNG",
+      "width": 1179,
+      "height": 1317
+    },
+    "detail": {
+      "driveId": "1S6B56WAraTtyH9B2qRNUEjZMlQ_LFIwy",
+      "title": "IMG_9393.PNG",
+      "width": 1179,
+      "height": 1390
+    }
+  },
+  "omissions": [
+    "部屋指定10%手数料とサービス10%の同時適用条件は予約時確認。表示11,000円からの公式日本語に従い単純な固定総額を計算しない。"
+  ]
+}
